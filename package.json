@@ -1,0 +1,16 @@
+{
+  "name": "ziyara-platform",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Ziyara - in-app marketplace brokering on-site IT visits between companies and technicians. Zero npm dependencies.",
+  "main": "server.js",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "seed:demo": "node scripts/seed-demo.js",
+    "test": "node test/e2e.js"
+  },
+  "license": "UNLICENSED"
+}
