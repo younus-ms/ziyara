@@ -84,6 +84,16 @@ Node.js, SQLite, HTML/CSS/JavaScript front-end
 
 <div dir="rtl">
 
+التوثيق التفصيلي السابق (واجهات API، الأمان، تفاصيل البناء) محفوظ كما هو في [`docs/README-full.md`](docs/README-full.md).
+
+</div>
+
+**Full previous documentation** (API, security notes, build details) is preserved in [`docs/README-full.md`](docs/README-full.md).
+
+---
+
+<div dir="rtl">
+
 الملفات التنفيذية الجاهزة (APK / HTML مبني / ZIP) تُطلب من صاحب المشروع.
 
 </div>
