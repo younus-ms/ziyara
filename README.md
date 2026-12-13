@@ -1,109 +1,89 @@
-# زيارة (Ziyara) / Ziyara Platform
+<div dir="rtl">
 
-![screenshot](docs/screenshot.png)
+# زيارة
+
+</div>
+
+# Ziyara
+
+> **منصة وسيطة بين الشركات والفنيين لزيارات ميدانية بدفع داخل المنصة.**
+>
+> A marketplace connecting companies with field technicians, with in-platform payment.
+
+<div dir="rtl">
+
+## عن المشروع
+
+منصة وسيطة لتنفيذ زيارات فنية على الموقع: الشركة تنشر طلب زيارة، الفنيون المعتمدون يقدمون عروضهم، والشركة تقبل عرضًا فيُحجز المبلغ من محفظتها كضمان، وبعد إغلاق الزيارة يُصرف للفني بعد خصم العمولة. كل التعامل المالي جوه المنصة، والمحادثة بتحجب أرقام الهواتف والروابط والبريد لحد إتمام الدفع. موجّهة لشركات الصيانة والتجزئة اللي بتدير زيارات متكررة عبر مدن مختلفة.
+
+</div>
+
+## About
+
+A marketplace for on-site technical visits: a company posts a visit request, approved technicians submit offers, the company accepts one and the amount is held from its wallet as escrow, then released to the technician after the visit closes, minus commission. All money moves inside the platform, and chat masks phone numbers, links and email until payment is done. Made for maintenance and retail companies running repeat visits across cities.
+
+<div dir="rtl">
+
+## لقطات من التطبيق
+
+</div>
+
+<table>
+<tr><td align="center"><img src="docs/screenshots/01-login.png" width="440" alt="Sign-in"><br><sub>تسجيل الدخول · Sign-in</sub></td><td align="center"><img src="docs/screenshots/02-dashboard.png" width="440" alt="Company dashboard"><br><sub>لوحة الشركة · Company dashboard</sub></td></tr>
+<tr><td align="center"><img src="docs/screenshots/03-requests.png" width="440" alt="Visit requests"><br><sub>طلبات الزيارات · Visit requests</sub></td><td align="center"><img src="docs/screenshots/04-technicians.png" width="440" alt="Technicians"><br><sub>الفنيون · Technicians</sub></td></tr>
+<tr><td align="center"><img src="docs/screenshots/05-wallet.png" width="440" alt="Wallet"><br><sub>المحفظة · Wallet</sub></td><td align="center"><img src="docs/screenshots/06-mobile.png" width="440" alt="Mobile view"><br><sub>على الموبايل · Mobile view</sub></td></tr>
+</table>
+
+<div dir="rtl">
+
+## المزايا
+
+- دورات كاملة: شركة، فني، إدارة
+- عروض أسعار ومحفظة بحجز المبلغ (ضمان)
+- محادثة بتحجب أرقام الهواتف والروابط والبريد
+- تقييمات وإغلاق زيارة بخطوات واضحة
+- لوحة إدارة بمتابعة الطلبات والمحافظ
+- بيانات تجريبية جاهزة للتجربة
+
+</div>
+
+## Features
+
+- Full roles: company, technician, admin
+- Offers and an escrow wallet
+- Chat that masks phone numbers, links and email
+- Ratings and a clear visit closing flow
+- Admin console for requests and wallets
+- Ready-made demo data
+
+<div dir="rtl">
+
+## التشغيل
+
+</div>
+
+```bash
+npm install
+npm start              # http://localhost:8080
+npm run seed:demo      # demo company, technicians and requests
+```
+
+<div dir="rtl">
+
+حسابات التجربة بتتطبع بعد seed: الشركة `demo@company.test` وكلمة المرور `Demo#2026`.
+
+</div>
+
+The seed prints demo accounts: company `demo@company.test` with password `Demo#2026`.
+
+## Tech stack
+
+Node.js, SQLite, HTML/CSS/JavaScript front-end
 
 ---
 
-## العربية
+<div dir="rtl">
 
-### ما هو المشروع
+الملفات التنفيذية الجاهزة (APK / HTML مبني / ZIP) تُطلب من صاحب المشروع.
 
-منصة وسيطة بين الشركات والفنيين لتنفيذ زيارات فنية على الموقع: الشركة تنشر طلب زيارة، الفنيون المعتمدون يقدمون عروضهم، الشركة تقبل عرضًا فيُحجز المبلغ من محفظتها داخل المنصة (ضمان)، وبعد تنفيذ الزيارة وإغلاق الطلب يُصرف المبلغ للفني بعد خصم العمولة.
-
-القاعدة الأساسية في البناء: كل التعامل المالي داخل التطبيق. لا روابط دفع خارجية ولا تحويلات بين الطرفين خارج المنصة، والمحادثة تحجب أرقام الهواتف والروابط والبريد حتى إتمام الدفع.
-
-الصورة اللي فوق من التشغيل الفعلي: شاشة الدخول.
-
-### اللي بيعمل
-
-- حسابات شركات وفنيين وإدارة، ومحفظة داخلية بحجز وصرف.
-- نشر طلب زيارة، عروض من الفنيين، قبول عرض، فاتورة، وإغلاق الطلب.
-- محادثة داخل الطلب بتحجب أرقام الموبايل والروابط والبريد قبل الدفع.
-- لوحة إدارة، وتصنيف فنيين، وتقارير.
-- بيانات تجريبية: `node scripts/seed-demo.js` بتعمل شركة وفنيين وإدارة، وبتطبع بيانات الدخول.
-- اختبارات: `node test/e2e.js`. صفر حزم خارجية، قاعدة SQLite مدمجة (`node:sqlite`).
-
-### التشغيل
-
-المتطلب: Node.js 22.13 أو أحدث.
-
-```bash
-node server.js                 # ثم افتح http://localhost:8080
-node scripts/seed-demo.js      # بيانات تجريبية بعد تشغيل السيرفر
-node test/e2e.js               # اختبارات
-```
-
-بيانات الدخول التجريبية اللي طبعها الـ seed: شركة `demo@company.test` وكلمة السر `Demo#2026`، وفنيين `hazem@demo.test` و`samir@demo.test` و`mona@demo.test` بنفس كلمة السر، وإدارة `admin@ziyara.local`.
-
-### اللي اتجرّب واللي ما اتجرّبش
-
-اتجرّب هنا في 12 ديسمبر 2026 على Node 22.24 لينكس:
-
-- تشغيل `scripts/seed-demo.js` (اتعملت البيانات التجريبية والمحفظة 4100 جنيه للشركة)، وتشغيل السيرفر وفتح شاشة الدخول. الصورة فوق من الجلسة دي.
-- الدخول البرمجي من السكربت اشتغل، لكن تسجيل الدخول من الصفحة في وضع التصوير ما كملش، فالصورة هي شاشة الدخول.
-
-ما اتجرّبش:
-
-- `node test/e2e.js` ما اتشغّلش في الجلسة دي.
-- ما اتعملش طلب زيارة كامل من الواجهة ولا قبول عرض ولا صرف للفني.
-- مافيش بوابة دفع حقيقية، المحفظة داخلية فقط.
-- مافيش تجربة على موبايل ولا على شبكة حقيقية.
-
-### الملفات الجاهزة على Drive
-
-Packaged builds and binaries are available from the project owner.
-
-- `ziyara-platform-3.0.0.zip` نسخة كاملة
-
----
-
-## English
-
-### What this is
-
-A marketplace between companies and technicians for on-site technical visits: the company posts a visit request, approved technicians submit offers, the company accepts one and the amount is held from its in-platform wallet as escrow, then released to the technician after the visit is completed and the request closed, minus the platform commission.
-
-The rule this build follows: all money moves inside the app. No external payment links and no transfers between the two sides outside the platform, and the chat masks phone numbers, links and email until payment is complete.
-
-The image above is a real run: the sign-in screen.
-
-### What works
-
-- Company, technician and admin accounts, and an internal wallet with hold and release.
-- Posting a visit request, technician offers, accepting an offer, an invoice, and closing the request.
-- In-request chat that masks phone numbers, links and email before payment.
-- An admin panel, technician tiers, and reports.
-- Demo data: `node scripts/seed-demo.js` creates a company, technicians and an admin, and prints the credentials.
-- Tests: `node test/e2e.js`. Zero external packages, with the built-in SQLite module (`node:sqlite`).
-
-### How to run
-
-Requirement: Node.js 22.13 or newer.
-
-```bash
-node server.js                 # then open http://localhost:8080
-node scripts/seed-demo.js      # demo data, with the server running
-node test/e2e.js               # tests
-```
-
-Demo credentials printed by the seed: company `demo@company.test` with password `Demo#2026`, technicians `hazem@demo.test`, `samir@demo.test` and `mona@demo.test` with the same password, and admin `admin@ziyara.local`.
-
-### What was tested and what was not
-
-Tested here on December 12, 2026, on Node 22.24 on Linux:
-
-- Ran `scripts/seed-demo.js` (demo data created, company wallet 4100 EGP), started the server and opened the sign-in screen. The image above is that session.
-- The script's own API sign-in worked, but signing in through the page did not complete under the capture setup, so the image is the sign-in screen.
-
-Not tested:
-
-- `node test/e2e.js` was not run in this session.
-- No full visit request from the interface, no offer acceptance and no payout to a technician.
-- No real payment gateway. The wallet is internal only.
-- Not tested on a phone or on a real network.
-
-### Files on Drive
-
-Packaged builds and binaries are available from the project owner.
-
-- `ziyara-platform-3.0.0.zip`: the full build
+</div>
