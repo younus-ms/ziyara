@@ -51,7 +51,7 @@ node test/e2e.js               # اختبارات
 
 ### الملفات الجاهزة على Drive
 
-https://drive.google.com/drive/folders/1jdQT1P63RVUiSi2IPBE0c-pncfF-4mcU
+Packaged builds and binaries are available from the project owner.
 
 - `ziyara-platform-3.0.0.zip` نسخة كاملة
 
@@ -104,6 +104,6 @@ Not tested:
 
 ### Files on Drive
 
-https://drive.google.com/drive/folders/1jdQT1P63RVUiSi2IPBE0c-pncfF-4mcU
+Packaged builds and binaries are available from the project owner.
 
 - `ziyara-platform-3.0.0.zip`: the full build
